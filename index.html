@@ -4,8 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NOMS is an independent engineering design practice providing mechanical design, CAD drafting, industrial piping and Revit MEP modelling services.">
-  <title>NOMS | Engineering Design Practice</title>
+
+  <meta name="description" content="NOMS is an independent engineering design practice offering mechanical design, CAD drafting, industrial piping and Revit MEP modelling.">
+
+  <title>NOMS | Beyond the Blueprint</title>
 
   <style>
     :root {
@@ -32,8 +34,8 @@
     body {
       font-family: Arial, Helvetica, sans-serif;
       color: var(--dark);
-      background: var(--white);
-      line-height: 1.6;
+      background: white;
+      line-height: 1.7;
     }
 
     a {
@@ -50,7 +52,7 @@
 
     header {
       background: var(--navy);
-      color: var(--white);
+      color: white;
       position: sticky;
       top: 0;
       z-index: 100;
@@ -60,16 +62,15 @@
     .navbar {
       min-height: 78px;
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       gap: 25px;
     }
 
     .logo {
-      font-size: 29px;
+      font-size: 30px;
       font-weight: 800;
       letter-spacing: 3px;
-      color: var(--white);
     }
 
     .logo span {
@@ -78,33 +79,34 @@
 
     .nav-links {
       display: flex;
-      align-items: center;
-      gap: 27px;
       list-style: none;
+      align-items: center;
+      gap: 32px;
     }
 
     .nav-links a {
-      font-size: 14px;
       color: #e2e9ed;
+      font-size: 14px;
       transition: 0.3s;
     }
 
-    .nav-links a:hover {
+    .nav-links a:hover,
+    .nav-links a.active {
       color: var(--gold);
     }
 
     .nav-contact {
       border: 1px solid var(--gold);
-      padding: 10px 18px;
+      padding: 10px 19px;
       border-radius: 3px;
     }
 
     .menu-toggle {
       display: none;
-      background: none;
       border: none;
+      background: none;
       color: white;
-      font-size: 28px;
+      font-size: 27px;
       cursor: pointer;
     }
 
@@ -112,7 +114,7 @@
 
     .hero {
       background:
-        linear-gradient(90deg, rgba(20,45,61,0.98), rgba(20,45,61,0.88)),
+        linear-gradient(90deg, rgba(20,45,61,0.98), rgba(20,45,61,0.86)),
         repeating-linear-gradient(
           135deg,
           #203e50,
@@ -120,8 +122,9 @@
           #142d3d 2px,
           #142d3d 8px
         );
+
       color: white;
-      padding: 105px 0 110px;
+      padding: 115px 0;
       position: relative;
       overflow: hidden;
     }
@@ -129,11 +132,11 @@
     .hero::after {
       content: "";
       position: absolute;
-      right: -100px;
-      bottom: -200px;
-      width: 480px;
-      height: 480px;
-      border: 1px solid rgba(214,167,92,0.25);
+      width: 450px;
+      height: 450px;
+      right: -120px;
+      bottom: -220px;
+      border: 1px solid rgba(214,167,92,0.3);
       border-radius: 50%;
       box-shadow:
         0 0 0 45px rgba(214,167,92,0.04),
@@ -141,7 +144,7 @@
     }
 
     .hero-content {
-      max-width: 760px;
+      max-width: 790px;
       position: relative;
       z-index: 1;
     }
@@ -152,14 +155,13 @@
       font-weight: bold;
       letter-spacing: 3px;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .hero h1 {
-      font-size: clamp(38px, 6vw, 65px);
+      font-size: clamp(42px, 6vw, 68px);
       line-height: 1.12;
-      margin-bottom: 24px;
-      font-weight: 750;
+      margin-bottom: 25px;
     }
 
     .hero h1 span {
@@ -169,22 +171,22 @@
     .hero p {
       color: #d6e0e5;
       font-size: 17px;
-      max-width: 650px;
-      margin-bottom: 34px;
+      max-width: 690px;
+      margin-bottom: 35px;
     }
 
     .hero-buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 15px;
     }
 
     .btn {
       display: inline-block;
-      padding: 13px 24px;
-      border-radius: 3px;
+      padding: 13px 25px;
       font-size: 14px;
       font-weight: bold;
+      border-radius: 3px;
       transition: 0.3s;
     }
 
@@ -194,170 +196,186 @@
     }
 
     .btn-gold:hover {
-      background: #e5bd7d;
+      background: #e6bd7b;
       transform: translateY(-2px);
     }
 
     .btn-outline {
-      border: 1px solid rgba(255,255,255,0.6);
+      border: 1px solid rgba(255,255,255,0.7);
       color: white;
     }
 
     .btn-outline:hover {
-      border-color: var(--gold);
       color: var(--gold);
+      border-color: var(--gold);
     }
 
-    /* INTRODUCTION */
+    /* GENERAL SECTION */
 
-    .intro {
-      padding: 85px 0 70px;
-      text-align: center;
+    section {
+      scroll-margin-top: 85px;
     }
 
     .section-label {
       color: var(--teal);
       font-size: 12px;
-      letter-spacing: 3px;
       font-weight: bold;
+      letter-spacing: 3px;
       text-transform: uppercase;
-      margin-bottom: 12px;
+      margin-bottom: 13px;
     }
 
     .section-title {
-      font-size: clamp(27px, 4vw, 39px);
+      font-size: clamp(28px, 4vw, 40px);
       color: var(--navy);
-      margin-bottom: 18px;
       line-height: 1.25;
-    }
-
-    .intro p {
-      max-width: 800px;
-      margin: auto;
-      color: var(--grey);
-      font-size: 16px;
-    }
-
-    /* NAVIGATION GRID */
-
-    .explore {
-      padding: 70px 0 90px;
-      background: var(--light);
-    }
-
-    .section-heading {
-      text-align: center;
-      margin-bottom: 45px;
-    }
-
-    .section-heading p {
-      color: var(--grey);
-      margin-top: 10px;
-    }
-
-    .navigation-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .nav-card {
-      background: white;
-      padding: 30px;
-      min-height: 220px;
-      border: 1px solid #e4e9ec;
-      border-bottom: 3px solid transparent;
-      transition: 0.3s;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .nav-card:hover {
-      transform: translateY(-5px);
-      border-bottom-color: var(--gold);
-      box-shadow: 0 12px 30px rgba(20,45,61,0.09);
-    }
-
-    .card-number {
-      color: var(--teal);
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 2px;
-      margin-bottom: 18px;
-    }
-
-    .nav-card h3 {
-      color: var(--navy);
-      font-size: 21px;
-      margin-bottom: 10px;
-    }
-
-    .nav-card p {
-      color: var(--grey);
-      font-size: 14px;
       margin-bottom: 22px;
     }
 
-    .card-link {
-      color: var(--teal);
-      font-weight: bold;
-      font-size: 13px;
+    .section-description {
+      color: var(--grey);
+      font-size: 16px;
+      max-width: 760px;
     }
 
-    .card-link span {
-      color: var(--gold);
-      margin-left: 5px;
-    }
+    /* WHO WE ARE */
 
-    /* CAPABILITIES */
-
-    .capabilities {
-      padding: 85px 0;
+    .about {
+      padding: 95px 0;
       background: white;
     }
 
-    .capability-grid {
+    .about-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-      margin-top: 40px;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 65px;
+      align-items: center;
     }
 
-    .capability {
-      padding: 28px;
-      border-left: 3px solid var(--teal);
+    .about-text p {
+      color: var(--grey);
+      margin-bottom: 18px;
+    }
+
+    .about-visual {
+      background: var(--navy);
+      min-height: 340px;
+      padding: 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-visual::before {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border: 1px solid rgba(214,167,92,0.35);
+      border-radius: 50%;
+      right: -70px;
+      top: -80px;
+    }
+
+    .about-visual h3 {
+      color: white;
+      font-size: 29px;
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .about-visual p {
+      color: #d6e0e5;
+      position: relative;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 3px;
+      background: var(--gold);
+      margin-bottom: 24px;
+    }
+
+    /* WHAT WE DO */
+
+    .what-we-do {
+      padding: 90px 0;
       background: var(--light);
     }
 
-    .capability h3 {
-      color: var(--navy);
-      margin-bottom: 12px;
-      font-size: 19px;
+    .what-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 42px;
     }
 
-    .capability p {
+    .what-card {
+      background: white;
+      padding: 30px;
+      border-top: 3px solid var(--teal);
+    }
+
+    .what-card h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .what-card p {
       color: var(--grey);
       font-size: 14px;
     }
 
-    /* CTA */
+    /* APPROACH */
+
+    .approach {
+      padding: 90px 0;
+      background: white;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .approach-item {
+      border-left: 3px solid var(--gold);
+      padding: 8px 20px;
+    }
+
+    .approach-item h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .approach-item p {
+      color: var(--grey);
+      font-size: 14px;
+    }
+
+    /* CALL TO ACTION */
 
     .cta {
       background: var(--navy-light);
-      padding: 70px 20px;
-      text-align: center;
       color: white;
+      text-align: center;
+      padding: 75px 20px;
     }
 
     .cta h2 {
-      font-size: 32px;
+      font-size: 34px;
       margin-bottom: 15px;
     }
 
     .cta p {
-      color: #d3dfe4;
-      margin-bottom: 25px;
+      color: #d6e0e5;
+      margin-bottom: 28px;
     }
 
     /* FOOTER */
@@ -372,14 +390,14 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 30px;
+      gap: 35px;
       margin-bottom: 35px;
     }
 
     .footer-brand h2 {
       color: white;
       letter-spacing: 3px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .footer-brand h2 span {
@@ -388,19 +406,19 @@
 
     .footer-brand p {
       font-size: 13px;
-      max-width: 320px;
+      max-width: 300px;
     }
 
     .footer-links h4 {
       color: white;
-      margin-bottom: 12px;
+      margin-bottom: 13px;
     }
 
     .footer-links a {
       display: block;
+      color: #c5d0d6;
       font-size: 13px;
       margin-bottom: 8px;
-      color: #c5d0d6;
     }
 
     .footer-links a:hover {
@@ -409,20 +427,15 @@
 
     .copyright {
       border-top: 1px solid rgba(255,255,255,0.12);
-      padding-top: 18px;
+      padding-top: 20px;
       text-align: center;
-      font-size: 12px;
       color: #91a1aa;
+      font-size: 12px;
     }
 
-    /* RESPONSIVE */
+    /* MOBILE */
 
     @media (max-width: 850px) {
-      .navigation-grid,
-      .capability-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
       .menu-toggle {
         display: block;
       }
@@ -437,30 +450,43 @@
         background: var(--navy);
         flex-direction: column;
         align-items: flex-start;
-        gap: 20px;
+        gap: 22px;
       }
 
       .nav-links.active {
         display: flex;
       }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .what-grid,
+      .approach-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     @media (max-width: 560px) {
       .hero {
-        padding: 75px 0;
+        padding: 80px 0;
       }
 
-      .navigation-grid,
-      .capability-grid {
+      .what-grid,
+      .approach-grid {
         grid-template-columns: 1fr;
       }
 
-      .nav-card {
-        min-height: 190px;
+      .about,
+      .what-we-do,
+      .approach {
+        padding: 65px 0;
       }
 
-      .intro {
-        padding: 65px 0 50px;
+      .about-visual {
+        min-height: 280px;
+        padding: 28px;
       }
 
       .footer-content {
@@ -472,19 +498,21 @@
 
 <body>
 
+  <!-- HEADER -->
+
   <header>
     <div class="container navbar">
 
       <a href="index.html" class="logo">NOMS<span>.</span></a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
         ☰
       </button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Engineering Services</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="contact.html" class="nav-contact">Contact</a></li>
       </ul>
@@ -494,180 +522,252 @@
 
   <main>
 
+    <!-- HERO -->
+
     <section class="hero">
       <div class="container">
+
         <div class="hero-content">
 
-          <div class="eyebrow">Independent Engineering Design Practice</div>
+          <div class="eyebrow">
+            Independent Engineering Design Practice
+          </div>
 
           <h1>
             Engineering Ideas.<br>
-            <span>Designed into Reality.</span>
+            <span>Beyond the Blueprint.</span>
           </h1>
 
           <p>
-            NOMS provides mechanical engineering design, CAD drafting,
-            industrial piping and BIM modelling services. We transform
-            engineering concepts and technical requirements into accurate,
-            practical and detailed design solutions.
+            NOMS provides engineering design, technical drafting,
+            industrial piping and BIM modelling services. We turn
+            engineering requirements into practical, detailed and
+            well-structured design solutions.
           </p>
 
           <div class="hero-buttons">
-            <a href="services.html" class="btn btn-gold">Explore Our Services</a>
-            <a href="portfolio.html" class="btn btn-outline">View Our Work</a>
+            <a href="services.html" class="btn btn-gold">
+              Explore Engineering Services
+            </a>
+
+            <a href="portfolio.html" class="btn btn-outline">
+              View Our Portfolio
+            </a>
           </div>
 
         </div>
+
       </div>
     </section>
 
-    <section class="intro">
+    <!-- WHO WE ARE -->
+
+    <section class="about">
       <div class="container">
 
-        <div class="section-label">Who We Are</div>
+        <div class="about-grid">
+
+          <div class="about-text">
+
+            <div class="section-label">Who We Are</div>
+
+            <h2 class="section-title">
+              About NOMS
+            </h2>
+
+            <p>
+              NOMS is an independent engineering design practice
+              focused on mechanical engineering, technical drafting,
+              industrial piping and building services modelling.
+            </p>
+
+            <p>
+              We bring together engineering knowledge, technical
+              understanding and digital design tools to develop
+              accurate drawings, detailed models and practical
+              engineering documentation.
+            </p>
+
+            <p>
+              Our work is built around understanding project
+              requirements and translating them into clear,
+              structured and useful engineering deliverables.
+            </p>
+
+            <a href="services.html" class="btn btn-gold">
+              Discover What We Do
+            </a>
+
+          </div>
+
+          <div class="about-visual">
+
+            <div class="gold-line"></div>
+
+            <h3>Beyond the Blueprint.</h3>
+
+            <p>
+              Engineering is more than producing drawings.
+              It is about understanding requirements, developing
+              solutions and communicating technical ideas
+              through design.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+
+    <section class="what-we-do">
+      <div class="container">
+
+        <div class="section-label">What We Do</div>
 
         <h2 class="section-title">
-          Engineering Design Beyond the Blueprint
+          Engineering Design & Technical Solutions
         </h2>
 
-        <p>
-          NOMS is an independent engineering design practice focused on
-          delivering technical design and modelling support across mechanical
-          engineering, industrial piping and building services. Our approach
-          combines engineering understanding, digital design tools and
-          attention to technical detail.
+        <p class="section-description">
+          We provide design and modelling support across different
+          engineering applications, helping clients develop,
+          document and communicate their technical projects.
         </p>
 
-      </div>
-    </section>
+        <div class="what-grid">
 
-    <section class="explore">
-      <div class="container">
-
-        <div class="section-heading">
-          <div class="section-label">Explore NOMS</div>
-          <h2 class="section-title">Discover Our Practice</h2>
-          <p>Explore our engineering services, technical capabilities and project work.</p>
-        </div>
-
-        <div class="navigation-grid">
-
-          <a href="about.html" class="nav-card">
-            <div>
-              <div class="card-number">01 / ABOUT</div>
-              <h3>About NOMS</h3>
-              <p>Discover our engineering approach, professional background and design philosophy.</p>
-            </div>
-            <div class="card-link">Explore About NOMS <span>→</span></div>
-          </a>
-
-          <a href="services.html" class="nav-card">
-            <div>
-              <div class="card-number">02 / SERVICES</div>
-              <h3>Engineering Services</h3>
-              <p>Explore our mechanical design, CAD drafting, piping and BIM modelling services.</p>
-            </div>
-            <div class="card-link">Explore Services <span>→</span></div>
-          </a>
-
-          <a href="portfolio.html" class="nav-card">
-            <div>
-              <div class="card-number">03 / PORTFOLIO</div>
-              <h3>Project Portfolio</h3>
-              <p>Browse engineering models, technical drawings, assemblies and project showcases.</p>
-            </div>
-            <div class="card-link">View Portfolio <span>→</span></div>
-          </a>
-
-          <a href="solidworks.html" class="nav-card">
-            <div>
-              <div class="card-number">04 / SOLIDWORKS</div>
-              <h3>SolidWorks Design</h3>
-              <p>Explore 3D parts, mechanical assemblies, exploded views and engineering drawings.</p>
-            </div>
-            <div class="card-link">Explore SolidWorks <span>→</span></div>
-          </a>
-
-          <a href="autocad.html" class="nav-card">
-            <div>
-              <div class="card-number">05 / AUTOCAD</div>
-              <h3>AutoCAD Drafting</h3>
-              <p>Explore 2D mechanical drawings, fabrication details, P&IDs and piping layouts.</p>
-            </div>
-            <div class="card-link">Explore AutoCAD <span>→</span></div>
-          </a>
-
-          <a href="revit-mep.html" class="nav-card">
-            <div>
-              <div class="card-number">06 / REVIT MEP</div>
-              <h3>Revit MEP & BIM</h3>
-              <p>Explore HVAC, plumbing, fire protection and industrial piping models.</p>
-            </div>
-            <div class="card-link">Explore Revit MEP <span>→</span></div>
-          </a>
-
-          <a href="industrial-piping.html" class="nav-card">
-            <div>
-              <div class="card-number">07 / INDUSTRIAL</div>
-              <h3>Industrial Piping</h3>
-              <p>Explore piping layouts, P&IDs, PFDs and industrial design documentation.</p>
-            </div>
-            <div class="card-link">Explore Piping <span>→</span></div>
-          </a>
-
-          <a href="contact.html" class="nav-card">
-            <div>
-              <div class="card-number">08 / CONTACT</div>
-              <h3>Work With NOMS</h3>
-              <p>Discuss an engineering project, design requirement or technical support opportunity.</p>
-            </div>
-            <div class="card-link">Get In Touch <span>→</span></div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="capabilities">
-      <div class="container">
-
-        <div class="section-heading">
-          <div class="section-label">Technical Capabilities</div>
-          <h2 class="section-title">Engineering Through Digital Design</h2>
-          <p>Our principal design platforms support a range of engineering applications.</p>
-        </div>
-
-        <div class="capability-grid">
-
-          <div class="capability">
-            <h3>Mechanical Design</h3>
-            <p>3D part modelling, assembly design, mechanical detailing and engineering drawings.</p>
+          <div class="what-card">
+            <h3>Mechanical Engineering Design</h3>
+            <p>
+              Mechanical components, product concepts, 3D models,
+              assemblies and engineering drawings.
+            </p>
           </div>
 
-          <div class="capability">
+          <div class="what-card">
             <h3>Technical Drafting</h3>
-            <p>2D engineering drawings, fabrication details, piping layouts and technical documentation.</p>
+            <p>
+              Detailed 2D drawings, fabrication documentation,
+              piping drawings and engineering revisions.
+            </p>
           </div>
 
-          <div class="capability">
-            <h3>BIM Modelling</h3>
-            <p>Building services modelling, coordinated MEP systems and BIM documentation.</p>
+          <div class="what-card">
+            <h3>Industrial Piping</h3>
+            <p>
+              Industrial piping layouts, P&IDs, PFDs and
+              technical piping documentation.
+            </p>
+          </div>
+
+          <div class="what-card">
+            <h3>Building Services Modelling</h3>
+            <p>
+              HVAC, plumbing and fire protection modelling
+              using building information modelling tools.
+            </p>
+          </div>
+
+          <div class="what-card">
+            <h3>3D Modelling & Assemblies</h3>
+            <p>
+              Detailed component modelling, assembly structures,
+              visualisation and engineering documentation.
+            </p>
+          </div>
+
+          <div class="what-card">
+            <h3>BIM Documentation</h3>
+            <p>
+              Engineering models and coordinated technical
+              documentation for building and industrial systems.
+            </p>
+          </div>
+
+        </div>
+
+        <div style="text-align:center; margin-top:40px;">
+          <a href="services.html" class="btn btn-gold">
+            View All Engineering Services
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OUR APPROACH -->
+
+    <section class="approach">
+      <div class="container">
+
+        <div class="section-label">Our Approach</div>
+
+        <h2 class="section-title">
+          How We Approach Engineering Design
+        </h2>
+
+        <p class="section-description">
+          Every engineering project begins with understanding
+          the requirement and ends with a clear technical
+          deliverable.
+        </p>
+
+        <div class="approach-grid">
+
+          <div class="approach-item">
+            <h3>01. Understand</h3>
+            <p>
+              Understand the client's requirements, project
+              objectives and technical specifications.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <h3>02. Design</h3>
+            <p>
+              Develop suitable engineering models, layouts
+              and detailed technical drawings.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <h3>03. Document</h3>
+            <p>
+              Prepare organised drawings, models and
+              engineering documentation for project use.
+            </p>
           </div>
 
         </div>
 
       </div>
     </section>
+
+    <!-- CONTACT CTA -->
 
     <section class="cta">
       <div class="container">
+
         <h2>Have an Engineering Project?</h2>
-        <p>Let's discuss your design requirements and explore practical engineering solutions.</p>
-        <a href="contact.html" class="btn btn-gold">Contact NOMS</a>
+
+        <p>
+          Let's discuss your design requirements and
+          explore practical engineering solutions.
+        </p>
+
+        <a href="contact.html" class="btn btn-gold">
+          Contact NOMS
+        </a>
+
       </div>
     </section>
 
   </main>
+
+  <!-- FOOTER -->
 
   <footer>
     <div class="container">
@@ -676,6 +776,7 @@
 
         <div class="footer-brand">
           <h2>NOMS<span>.</span></h2>
+
           <p>
             Independent Engineering Design Practice.
             <br><br>
@@ -684,23 +785,19 @@
         </div>
 
         <div class="footer-links">
-          <h4>Explore</h4>
-          <a href="about.html">About</a>
-          <a href="services.html">Services</a>
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="services.html">Engineering Services</a>
           <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
         </div>
 
         <div class="footer-links">
-          <h4>Design Platforms</h4>
-          <a href="solidworks.html">SolidWorks</a>
-          <a href="autocad.html">AutoCAD</a>
-          <a href="revit-mep.html">Revit MEP</a>
-          <a href="industrial-piping.html">Industrial Piping</a>
-        </div>
-
-        <div class="footer-links">
-          <h4>Connect</h4>
-          <a href="contact.html">Contact NOMS</a>
+          <h4>Engineering</h4>
+          <a href="services.html">Mechanical Design</a>
+          <a href="services.html">Technical Drafting</a>
+          <a href="services.html">Industrial Piping</a>
+          <a href="services.html">BIM Modelling</a>
         </div>
 
       </div>
@@ -718,7 +815,9 @@
 
     menuToggle.addEventListener("click", function () {
       navLinks.classList.toggle("active");
+
       const isOpen = navLinks.classList.contains("active");
+
       menuToggle.setAttribute("aria-expanded", isOpen);
       menuToggle.textContent = isOpen ? "×" : "☰";
     });
