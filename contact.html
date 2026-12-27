@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact NOMS for mechanical design, CAD drafting, Revit MEP and industrial piping design services.">
+  <title>Contact | NOMS Engineering</title>
+
+  <style>
+    :root {
+      --navy: #142d3d;
+      --gold: #d6a75c;
+      --teal: #277c78;
+      --white: #ffffff;
+      --light: #f4f6f7;
+      --text: #34434d;
+      --muted: #687780;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: var(--navy);
+      padding: 18px 7%;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: var(--white);
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--white);
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 85px 7%;
+      text-align: center;
+    }
+
+    .hero .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      margin: 15px 0;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      color: #d9e1e5;
+      font-size: 17px;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto;
+      padding: 75px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      max-width: 680px;
+      margin: auto;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .contact-card {
+      background: var(--light);
+      padding: 30px 25px;
+      border-radius: 8px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .contact-card .icon {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .contact-card a {
+      color: var(--teal);
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card a:hover {
+      color: var(--navy);
+      text-decoration: underline;
+    }
+
+    .secondary-email {
+      display: block;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: normal !important;
+    }
+
+    .details {
+      background: var(--light);
+    }
+
+    .details-inner {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .details h2 {
+      color: var(--navy);
+      font-size: 29px;
+      margin-bottom: 18px;
+    }
+
+    .details p {
+      margin-bottom: 18px;
+      color: var(--muted);
+    }
+
+    .details ul {
+      padding-left: 22px;
+      margin-bottom: 25px;
+    }
+
+    .details li {
+      margin-bottom: 9px;
+    }
+
+    .cta {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 65px 7%;
+    }
+
+    .cta h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #d9e1e5;
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 27px;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: var(--white);
+    }
+
+    footer {
+      background: #0d202c;
+      color: #c6d0d6;
+      padding: 25px 7%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 800px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">NOMS<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Engineering Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">Contact NOMS</p>
+    <h1>Let's Discuss Your Project</h1>
+    <p>
+      Have an engineering design, CAD drafting or BIM modelling
+      requirement? Get in touch to discuss your project scope,
+      technical requirements and possible solutions.
+    </p>
+  </section>
+
+  <main>
+    <section class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Get in Touch</p>
+        <h2>Contact Information</h2>
+        <p>
+          NOMS is based in Dar es Salaam, Tanzania, providing
+          engineering design support to clients locally and internationally.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <div class="icon">✉</div>
+          <h3>Email</h3>
+          <p>For project enquiries, quotations and professional communication:</p>
+          <a href="mailto:nomscompanyltd@gmail.com?subject=NOMS%20Project%20Enquiry">
+            nomscompanyltd@gmail.com
+          </a>
+          <a class="secondary-email"
+             href="mailto:msellenovatus.cad@gmail.com">
+            Alternative email: msellenovatus.cad@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="icon">☎</div>
+          <h3>Phone & WhatsApp</h3>
+          <p>Contact us directly to discuss your project or make an enquiry:</p>
+          <a href="tel:+255614947756">+255 614 947 756</a>
+          <p style="margin-top: 15px;">
+            <a href="https://wa.me/255614947756" target="_blank" rel="noopener noreferrer">
+              Start a WhatsApp conversation →
+            </a>
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="icon">⌖</div>
+          <h3>Location</h3>
+          <p>
+            Based in Dar es Salaam, Tanzania. Supporting projects
+            through local and remote engineering services.
+          </p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Dar+es+Salaam+Tanzania"
+             target="_blank" rel="noopener noreferrer">
+            Dar es Salaam · Tanzania
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="details">
+      <div class="container details-inner">
+        <h2>What Can We Discuss?</h2>
+        <p>
+          Whether you are developing a new product, preparing technical
+          drawings or coordinating an engineering project, NOMS can
+          discuss the design and documentation support required.
+        </p>
+
+        <ul>
+          <li>Mechanical design and SolidWorks modelling</li>
+          <li>AutoCAD drafting and engineering drawings</li>
+          <li>Revit MEP modelling and BIM documentation</li>
+          <li>Industrial piping layouts, P&IDs and PFDs</li>
+          <li>Spool drawings and piping documentation</li>
+          <li>Drawing revisions and CAD file preparation</li>
+        </ul>
+
+        <h2>How to Get Started</h2>
+        <p>
+          Send an email or WhatsApp message describing your project.
+          Where available, include reference drawings, sketches,
+          dimensions, technical requirements and expected deliverables.
+        </p>
+        <p>
+          We can then discuss the project scope, required files,
+          timeline and the appropriate engineering support.
+        </p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Have a Project in Mind?</h2>
+      <p>
+        Start the conversation with NOMS and discuss how your
+        engineering design or documentation requirements can be supported.
+      </p>
+      <a class="button"
+         href="mailto:nomscompanyltd@gmail.com?subject=NOMS%20Project%20Enquiry">
+        Send a Project Enquiry
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>NOMS</strong> — Independent Engineering Design Practice</p>
+    <p>Beyond the Blueprint.</p>
+    <p>© 2026 NOMS. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
