@@ -5,212 +5,278 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SolidWorks Mechanical Design | NOMS</title>
-<meta name="description" content="NOMS SolidWorks mechanical design services including parametric 3D modelling, part and assembly design, engineering drawings and simulation.">
+<meta name="description" content="NOMS SolidWorks services: mechanical design, 3D modelling, assemblies, engineering drawings, simulation, sheet metal, laser cutting and 3D printing preparation.">
 
 <style>
 :root {
-  --navy: #142d3d;
-  --gold: #d6a75c;
-  --teal: #277c78;
-  --light: #f4f6f7;
-  --white: #ffffff;
-  --text: #263642;
-  --muted: #657580;
+  --navy:#142d3d;
+  --gold:#d6a75c;
+  --teal:#277c78;
+  --light:#f4f6f7;
+  --white:#fff;
+  --text:#263642;
+  --muted:#657580;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
-  background: var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
 }
 header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
 }
 .logo {
-  color: white;
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-decoration: none;
+  color:white;
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-decoration:none;
 }
-.logo span { color: var(--gold); }
-nav { display: flex; gap: 22px; flex-wrap: wrap; }
+.logo span {color:var(--gold)}
+nav {display:flex;gap:22px;flex-wrap:wrap}
 nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
+  color:white;
+  text-decoration:none;
+  font-size:14px;
 }
-nav a:hover { color: var(--gold); }
+nav a:hover {color:var(--gold)}
 
 .hero {
-  background: linear-gradient(120deg, #142d3d, #1c4856);
-  color: white;
-  padding: 90px 7%;
+  background:linear-gradient(120deg,#142d3d,#1c4856);
+  color:white;
+  padding:90px 7%;
 }
-.hero-content { max-width: 850px; }
+.hero-content {max-width:850px}
 .eyebrow {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 13px;
-  font-weight: bold;
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:13px;
+  font-weight:bold;
 }
 h1 {
-  font-size: clamp(36px, 5vw, 58px);
-  line-height: 1.15;
-  margin: 18px 0;
+  font-size:clamp(36px,5vw,58px);
+  line-height:1.15;
+  margin:18px 0;
 }
 .hero p {
-  color: #e0e8ec;
-  max-width: 700px;
-  font-size: 17px;
+  color:#e0e8ec;
+  max-width:700px;
+  font-size:17px;
 }
 .btn {
-  display: inline-block;
-  margin-top: 28px;
-  padding: 13px 24px;
-  background: var(--gold);
-  color: var(--navy);
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 4px;
+  display:inline-block;
+  margin-top:28px;
+  padding:13px 24px;
+  background:var(--gold);
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:4px;
 }
-.btn:hover { background: white; }
+.btn:hover {background:white}
 
-section { padding: 70px 7%; }
+section {padding:70px 7%}
 .section-heading {
-  max-width: 760px;
-  margin-bottom: 35px;
+  max-width:780px;
+  margin-bottom:35px;
 }
 .section-heading h2 {
-  color: var(--navy);
-  font-size: 32px;
-  line-height: 1.25;
-  margin-bottom: 12px;
+  color:var(--navy);
+  font-size:32px;
+  line-height:1.25;
+  margin-bottom:12px;
 }
-.section-heading p { color: var(--muted); }
+.section-heading p {color:var(--muted)}
 
-.intro {
-  background: var(--light);
-}
+.intro {background:var(--light)}
 .intro-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 45px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:45px;
+  align-items:center;
 }
 .intro-panel {
-  background: var(--navy);
-  color: white;
-  padding: 32px;
-  border-left: 5px solid var(--gold);
-  border-radius: 5px;
+  background:var(--navy);
+  color:white;
+  padding:32px;
+  border-left:5px solid var(--gold);
+  border-radius:5px;
 }
-.intro-panel h3 { margin-bottom: 12px; color: var(--gold); }
+.intro-panel h3 {
+  margin-bottom:12px;
+  color:var(--gold);
+}
 
 .services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
 }
 .service-card {
-  border: 1px solid #e1e6e9;
-  padding: 25px;
-  border-radius: 6px;
-  background: white;
-}
-.service-card .number {
-  color: var(--gold);
-  font-weight: bold;
-  font-size: 14px;
-}
-.service-card h3 {
-  color: var(--navy);
-  margin: 10px 0;
-  font-size: 19px;
-}
-.service-card p {
-  color: var(--muted);
-  font-size: 14px;
+  border:1px solid #e1e6e9;
+  padding:25px;
+  border-radius:6px;
+  background:white;
+  transition:.2s ease;
 }
 .service-card:hover {
-  border-color: var(--teal);
-  transform: translateY(-3px);
-  transition: 0.2s ease;
+  border-color:var(--teal);
+  transform:translateY(-3px);
+}
+.number {
+  color:var(--gold);
+  font-weight:bold;
+  font-size:14px;
+}
+.service-card h3 {
+  color:var(--navy);
+  margin:10px 0;
+  font-size:19px;
+}
+.service-card p {
+  color:var(--muted);
+  font-size:14px;
 }
 
-.deliverables { background: var(--light); }
+.projects {background:var(--light)}
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+.project-card {
+  background:white;
+  border:1px solid #e1e6e9;
+  border-radius:6px;
+  overflow:hidden;
+}
+.project-card img {
+  display:block;
+  width:100%;
+  height:270px;
+  object-fit:contain;
+  background:#e9eef0;
+}
+.project-info {padding:22px}
+.project-info h3 {
+  color:var(--navy);
+  margin-bottom:8px;
+}
+.project-info p {
+  color:var(--muted);
+  font-size:14px;
+}
+.project-tag {
+  display:inline-block;
+  margin-top:12px;
+  color:var(--teal);
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.portfolio-link {
+  display:inline-block;
+  margin-top:30px;
+  color:var(--teal);
+  font-weight:bold;
+  text-decoration:none;
+}
+.portfolio-link:hover {color:var(--navy)}
+
+.deliverables {background:white}
 .deliverable-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
 }
 .deliverable {
-  background: white;
-  padding: 18px 20px;
-  border-left: 3px solid var(--teal);
-  border-radius: 4px;
+  background:var(--light);
+  padding:18px 20px;
+  border-left:3px solid var(--teal);
+  border-radius:4px;
 }
-.deliverable strong { color: var(--navy); }
+.deliverable strong {color:var(--navy)}
+.deliverable p {
+  color:var(--muted);
+  font-size:14px;
+}
 
 .process-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
 }
 .process-item {
-  border-top: 3px solid var(--gold);
-  padding-top: 18px;
+  border-top:3px solid var(--gold);
+  padding-top:18px;
 }
-.process-item h3 { color: var(--navy); margin-bottom: 8px; }
-.process-item p { color: var(--muted); font-size: 14px; }
-
+.process-item h3 {
+  color:var(--navy);
+  margin-bottom:8px;
+}
+.process-item p {
+  color:var(--muted);
+  font-size:14px;
+}
 .note {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 20px;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:20px;
 }
 .cta {
-  background: var(--navy);
-  color: white;
-  text-align: center;
+  background:var(--navy);
+  color:white;
+  text-align:center;
 }
-.cta h2 { font-size: 32px; margin-bottom: 12px; }
-.cta p { color: #dce5e9; max-width: 650px; margin: auto; }
+.cta h2 {
+  font-size:32px;
+  margin-bottom:12px;
+}
+.cta p {
+  color:#dce5e9;
+  max-width:650px;
+  margin:auto;
+}
+.cta .portfolio-link {color:var(--gold)}
 
 footer {
-  background: #0e222e;
-  color: #cbd5da;
-  text-align: center;
-  padding: 25px 7%;
-  font-size: 13px;
+  background:#0e222e;
+  color:#cbd5da;
+  text-align:center;
+  padding:25px 7%;
+  font-size:13px;
 }
-footer strong { color: var(--gold); }
+footer strong {color:var(--gold)}
 
-@media(max-width: 850px) {
-  .services-grid { grid-template-columns: repeat(2, 1fr); }
-  .process-grid { grid-template-columns: repeat(2, 1fr); }
-  .intro-grid { grid-template-columns: 1fr; }
+@media(max-width:850px) {
+  .services-grid {grid-template-columns:repeat(2,1fr)}
+  .process-grid {grid-template-columns:repeat(2,1fr)}
+  .intro-grid {grid-template-columns:1fr}
 }
-@media(max-width: 560px) {
-  header { padding: 16px 5%; }
-  nav { gap: 13px; }
-  nav a { font-size: 12px; }
-  .hero { padding: 65px 6%; }
-  section { padding: 55px 6%; }
+@media(max-width:560px) {
+  header {padding:16px 5%}
+  nav {gap:13px}
+  nav a {font-size:12px}
+  .hero {padding:65px 6%}
+  section {padding:55px 6%}
   .services-grid,
   .deliverable-grid,
-  .process-grid { grid-template-columns: 1fr; }
-  .section-heading h2 { font-size: 27px; }
+  .process-grid,
+  .project-grid {grid-template-columns:1fr}
+  .section-heading h2 {font-size:27px}
+  .project-card img {height:230px}
 }
 </style>
 </head>
@@ -229,6 +295,7 @@ footer strong { color: var(--gold); }
 
 <main>
 
+<!-- HERO -->
 <div class="hero">
   <div class="hero-content">
     <div class="eyebrow">Engineering Services / SolidWorks</div>
@@ -236,13 +303,14 @@ footer strong { color: var(--gold); }
     <p>
       From individual mechanical components to complete assemblies,
       NOMS provides SolidWorks design and modelling services that
-      transform engineering concepts into detailed digital models
-      and practical technical documentation.
+      transform engineering concepts into detailed digital models,
+      technical drawings and practical manufacturing documentation.
     </p>
     <a class="btn" href="contact.html">Discuss a Design Project</a>
   </div>
 </div>
 
+<!-- INTRODUCTION -->
 <section class="intro">
   <div class="intro-grid">
     <div>
@@ -263,17 +331,19 @@ footer strong { color: var(--gold); }
         the objective is to produce clear and useful design outputs.
       </p>
     </div>
+
     <div class="intro-panel">
       <h3>Our Design Focus</h3>
       <p>
         Functional geometry. Structured modelling.
         Accurate dimensions. Assembly compatibility.
-        Clear engineering drawings. Practical design documentation.
+        Manufacturing preparation. Clear engineering documentation.
       </p>
     </div>
   </div>
 </section>
 
+<!-- SERVICES -->
 <section>
   <div class="section-heading">
     <h2>SolidWorks Services</h2>
@@ -289,10 +359,10 @@ footer strong { color: var(--gold); }
       <div class="number">01 / MODELLING</div>
       <h3>3D Part Modelling</h3>
       <p>
-        Creation of individual mechanical components using
-        parametric features, sketches, dimensions and design
-        relationships. Includes new component development and
-        modification of existing models.
+        Creation of individual mechanical components using parametric
+        features, sketches, dimensions and design relationships.
+        Includes new component development and modification of
+        existing models.
       </p>
     </div>
 
@@ -301,8 +371,8 @@ footer strong { color: var(--gold); }
       <h3>Assembly Design</h3>
       <p>
         Development of multi-component assemblies, component
-        positioning, mates, fit relationships and assembly
-        structures to represent how mechanical systems come together.
+        positioning, mates, fit relationships and assembly structures
+        to represent how mechanical systems come together.
       </p>
     </div>
 
@@ -310,9 +380,9 @@ footer strong { color: var(--gold); }
       <div class="number">03 / DOCUMENTATION</div>
       <h3>Engineering Drawings</h3>
       <p>
-        Preparation of detailed 2D engineering drawings from
-        3D models, including dimensions, tolerances where specified,
-        section views, detail views and drawing annotations.
+        Preparation of detailed 2D engineering drawings from 3D models,
+        including dimensions, specified tolerances, section views,
+        detail views and drawing annotations.
       </p>
     </div>
 
@@ -321,8 +391,8 @@ footer strong { color: var(--gold); }
       <h3>Exploded Views</h3>
       <p>
         Exploded assembly representations, component separation,
-        item identification and visual documentation to help
-        communicate assembly structure and component relationships.
+        item identification and visual documentation to communicate
+        assembly structure and component relationships.
       </p>
     </div>
 
@@ -330,10 +400,9 @@ footer strong { color: var(--gold); }
       <div class="number">05 / DEVELOPMENT</div>
       <h3>Design Modification</h3>
       <p>
-        Editing existing SolidWorks parts and assemblies,
-        adjusting dimensions, changing geometry, updating
-        components and developing models from supplied drawings
-        or reference information.
+        Editing existing SolidWorks parts and assemblies, adjusting
+        dimensions, changing geometry, updating components and
+        developing models from supplied drawings or references.
       </p>
     </div>
 
@@ -341,19 +410,19 @@ footer strong { color: var(--gold); }
       <div class="number">06 / ANALYSIS</div>
       <h3>Simulation &amp; Analysis</h3>
       <p>
-        SolidWorks simulation studies for suitable engineering
-        models, including static structural analysis, stress,
-        displacement and factor of safety evaluation.
+        Suitable SolidWorks simulation studies, including static
+        structural analysis, stress, displacement and factor of
+        safety evaluation based on supplied engineering inputs.
       </p>
     </div>
 
     <div class="service-card">
       <div class="number">07 / SHEET METAL</div>
-      <h3>Sheet Metal Modelling</h3>
+      <h3>Sheet Metal Design</h3>
       <p>
-        Development of sheet metal components with defined
-        thickness, bends and flat-pattern information for
-        suitable fabrication requirements.
+        Development of sheet metal components with defined thickness,
+        bends, reliefs and flat patterns for suitable manufacturing
+        and fabrication requirements.
       </p>
     </div>
 
@@ -361,9 +430,9 @@ footer strong { color: var(--gold); }
       <div class="number">08 / STRUCTURES</div>
       <h3>Weldments &amp; Frames</h3>
       <p>
-        Modelling of structural members, frames and welded
-        component arrangements, with relevant cut-list
-        and drawing documentation where required.
+        Modelling of structural members, frames and welded component
+        arrangements, with relevant cut-list and drawing documentation
+        where required.
       </p>
     </div>
 
@@ -371,57 +440,202 @@ footer strong { color: var(--gold); }
       <div class="number">09 / CONVERSION</div>
       <h3>CAD Model Conversion</h3>
       <p>
-        Development of editable 3D models from supplied
-        engineering drawings, sketches, reference dimensions
-        and supported CAD exchange files.
+        Development of editable 3D models from supplied engineering
+        drawings, sketches, reference dimensions and supported
+        CAD exchange files.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="number">10 / MANUFACTURING</div>
+      <h3>Laser Cutting &amp; CNC Preparation</h3>
+      <p>
+        Preparation of sheet metal flat patterns, cutting profiles
+        and fabrication geometry. DXF and other compatible exports
+        for laser cutting, plasma cutting and CNC workflows.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="number">11 / ADDITIVE MANUFACTURING</div>
+      <h3>3D Printing Preparation</h3>
+      <p>
+        Preparation of 3D models for additive manufacturing,
+        including STL and 3MF exports, model checks and design
+        adjustments for suitable printing workflows.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="number">12 / VISUALISATION</div>
+      <h3>Design Visualisation</h3>
+      <p>
+        Clear model views, assembly presentations and visual
+        representations to communicate mechanical concepts,
+        components and product designs.
       </p>
     </div>
 
   </div>
 </section>
 
+<!-- PROJECT SHOWCASE -->
+<section class="projects">
+  <div class="section-heading">
+    <h2>Selected Mechanical Design Projects</h2>
+    <p>
+      Examples of mechanical assemblies and component modelling.
+      The project images below should be replaced with approved
+      images from the actual NOMS portfolio.
+    </p>
+  </div>
+
+  <div class="project-grid">
+
+    <article class="project-card">
+      <img src="images/automatic-potato-slicer.jpg"
+           alt="Automatic potato slicing machine SolidWorks assembly">
+      <div class="project-info">
+        <h3>Automatic Potato Slicing Machine</h3>
+        <p>
+          Mechanical machine assembly incorporating a hopper,
+          cutting mechanism, frame, shafts, drive components
+          and discharge arrangement.
+        </p>
+        <span class="project-tag">Machine Design · Assembly</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="images/motorized-soil-compactor.jpg"
+           alt="Motorized soil compactor SolidWorks assembly">
+      <div class="project-info">
+        <h3>Motorized Soil Compactor</h3>
+        <p>
+          Mechanical assembly with frame, drive components,
+          wheels, shafts, transmission elements and compacting
+          mechanism.
+        </p>
+        <span class="project-tag">Mechanical Design · Assembly</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="images/mechanical-components.jpg"
+           alt="SolidWorks mechanical component models">
+      <div class="project-info">
+        <h3>Mechanical Component Modelling</h3>
+        <p>
+          Individual components including bearing supports,
+          hoppers, cutting elements, plates and drive components.
+        </p>
+        <span class="project-tag">3D Part Modelling</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="images/solidworks-exploded-assembly.jpg"
+           alt="SolidWorks exploded assembly view">
+      <div class="project-info">
+        <h3>Assembly &amp; Component Documentation</h3>
+        <p>
+          Assembly breakdowns and component-level design
+          documentation to communicate mechanical construction.
+        </p>
+        <span class="project-tag">Assembly · Documentation</span>
+      </div>
+    </article>
+
+  </div>
+
+  <a class="portfolio-link" href="portfolio.html">
+    Explore the Full Engineering Portfolio →
+  </a>
+</section>
+
+<!-- DELIVERABLES -->
 <section class="deliverables">
   <div class="section-heading">
-    <h2>What Clients Can Request</h2>
+    <h2>Engineering &amp; Manufacturing Deliverables</h2>
     <p>
-      Deliverables are agreed according to the project scope
-      and the client's intended use of the design.
+      NOMS can prepare and supply different file formats depending
+      on the client's design, documentation and manufacturing needs.
     </p>
   </div>
 
   <div class="deliverable-grid">
+
     <div class="deliverable">
-      <strong>Native SolidWorks Files</strong>
-      <p>Editable part, assembly and drawing files.</p>
+      <strong>SLDPRT</strong>
+      <p>Editable SolidWorks part files.</p>
     </div>
+
     <div class="deliverable">
-      <strong>STEP Files</strong>
-      <p>3D model exchange files for compatible CAD software.</p>
+      <strong>SLDASM</strong>
+      <p>Editable SolidWorks assembly files.</p>
     </div>
+
     <div class="deliverable">
-      <strong>STL Files</strong>
-      <p>Suitable model exports for 3D printing workflows.</p>
+      <strong>SLDDRW</strong>
+      <p>SolidWorks engineering drawing files.</p>
     </div>
+
     <div class="deliverable">
-      <strong>PDF Engineering Drawings</strong>
-      <p>Shareable technical drawings and documentation.</p>
+      <strong>DXF</strong>
+      <p>2D profiles for laser cutting, plasma cutting and sheet metal fabrication.</p>
     </div>
+
     <div class="deliverable">
-      <strong>Exploded Assembly Views</strong>
-      <p>Visual breakdowns of components and assembly structures.</p>
+      <strong>DWG</strong>
+      <p>2D engineering and fabrication drawings.</p>
     </div>
+
+    <div class="deliverable">
+      <strong>STEP (STP)</strong>
+      <p>3D CAD exchange files for machining and compatible CAD systems.</p>
+    </div>
+
+    <div class="deliverable">
+      <strong>IGES (IGS)</strong>
+      <p>3D geometry exchange files.</p>
+    </div>
+
+    <div class="deliverable">
+      <strong>STL</strong>
+      <p>3D printing model files.</p>
+    </div>
+
+    <div class="deliverable">
+      <strong>3MF</strong>
+      <p>3D printing files supporting additional model information.</p>
+    </div>
+
+    <div class="deliverable">
+      <strong>PDF</strong>
+      <p>Shareable engineering and fabrication drawings.</p>
+    </div>
+
     <div class="deliverable">
       <strong>Simulation Reports</strong>
-      <p>Study results and supporting analysis documentation where applicable.</p>
+      <p>Analysis results and supporting documentation where applicable.</p>
     </div>
+
+    <div class="deliverable">
+      <strong>Manufacturing Documentation</strong>
+      <p>Agreed fabrication drawings, flat patterns, cut lists and supporting details.</p>
+    </div>
+
   </div>
 
   <p class="note">
-    File formats, drawing standards, dimensions and analysis
-    requirements are agreed before work begins.
+    File formats, drawing standards, dimensions, tolerances and
+    analysis requirements are agreed before work begins.
+    Final compatibility depends on the receiving software and
+    manufacturing process.
   </p>
 </section>
 
+<!-- WORK PROCESS -->
 <section>
   <div class="section-heading">
     <h2>How We Approach a Design Project</h2>
@@ -436,14 +650,17 @@ footer strong { color: var(--gold); }
       <h3>01. Understand</h3>
       <p>Review the concept, drawings, specifications and intended function.</p>
     </div>
+
     <div class="process-item">
       <h3>02. Model</h3>
       <p>Develop the parts, features and assemblies using an organised modelling approach.</p>
     </div>
+
     <div class="process-item">
       <h3>03. Verify</h3>
       <p>Review dimensions, component relationships and agreed design or simulation requirements.</p>
     </div>
+
     <div class="process-item">
       <h3>04. Deliver</h3>
       <p>Prepare the agreed CAD files, drawings, exports and supporting documentation.</p>
@@ -451,17 +668,22 @@ footer strong { color: var(--gold); }
   </div>
 </section>
 
+<!-- CONTACT -->
 <section class="cta">
   <h2>Have a Mechanical Design Requirement?</h2>
   <p>
     Whether you need a single component, a complete assembly,
-    engineering drawings or design analysis, NOMS can help
-    develop your engineering requirements into structured
-    CAD outputs.
+    engineering drawings, manufacturing preparation or design
+    analysis, NOMS can help develop your requirements into
+    structured CAD outputs.
   </p>
+
   <a class="btn" href="contact.html">Contact NOMS</a>
+
   <p style="margin-top:18px;">
-    <a href="portfolio.html" style="color:#d6a75c;">View Portfolio Projects →</a>
+    <a class="portfolio-link" href="portfolio.html">
+      View Portfolio Projects →
+    </a>
   </p>
 </section>
 
