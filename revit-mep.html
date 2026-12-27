@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revit MEP & BIM Modelling Services | NOMS</title>
+<meta name="description" content="NOMS provides Revit MEP modelling, HVAC, plumbing, fire protection, industrial piping and BIM documentation services.">
+
+<style>
+:root {
+  --navy:#142d3d;
+  --gold:#d6a75c;
+  --teal:#277c78;
+  --light:#f4f6f7;
+  --white:#fff;
+  --text:#263642;
+  --muted:#647480;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
+}
+a {text-decoration:none;color:inherit}
+header {
+  background:var(--navy);
+  color:white;
+  padding:20px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+}
+.logo {font-size:25px;font-weight:800;letter-spacing:2px}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:24px;flex-wrap:wrap}
+nav a {font-size:14px;color:#edf1f3}
+nav a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(120deg,#142d3d,#244b5b);
+  color:white;
+  padding:90px 7%;
+}
+.hero-content {max-width:850px}
+.eyebrow {
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:13px;
+  font-weight:bold;
+}
+h1 {font-size:clamp(36px,5vw,58px);line-height:1.15;margin:18px 0}
+.hero p {font-size:18px;color:#e0e8eb;max-width:720px}
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--navy);
+  padding:13px 24px;
+  margin-top:26px;
+  font-weight:bold;
+  border-radius:4px;
+}
+.btn:hover {background:white}
+section {padding:70px 7%}
+.section-heading {max-width:780px;margin-bottom:35px}
+h2 {font-size:32px;color:var(--navy);margin-bottom:14px}
+.section-heading p {color:var(--muted)}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.service-card {
+  padding:25px;
+  background:var(--light);
+  border-left:4px solid var(--teal);
+  border-radius:5px;
+}
+.service-card h3 {color:var(--navy);margin-bottom:10px;font-size:19px}
+.service-card p {font-size:14px;color:var(--muted)}
+.service-card ul {padding-left:18px;margin-top:12px;font-size:14px}
+.dark {background:var(--navy);color:white}
+.dark h2 {color:white}
+.dark .section-heading p {color:#d0dce1}
+.deliverables {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:12px;
+}
+.deliverable {
+  background:#203e50;
+  padding:17px;
+  border-radius:4px;
+  color:white;
+  font-size:14px;
+}
+.workflow {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:20px;
+}
+.step {border-top:3px solid var(--gold);padding-top:18px}
+.step h3 {color:var(--navy);margin-bottom:8px}
+.step p {color:var(--muted);font-size:14px}
+.portfolio-note {
+  padding:28px;
+  background:var(--light);
+  border-radius:5px;
+}
+.portfolio-note p {color:var(--muted);margin-top:8px}
+.cta {background:#edf2f3;text-align:center}
+.cta p {max-width:650px;margin:0 auto;color:var(--muted)}
+footer {
+  background:#0d202c;
+  color:#d0dce1;
+  padding:28px 7%;
+  text-align:center;
+  font-size:13px;
+}
+footer span {color:var(--gold)}
+@media(max-width:600px) {
+  header {padding:18px 5%}
+  nav {gap:13px}
+  nav a {font-size:13px}
+  section {padding:52px 6%}
+  .hero {padding:65px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">NOMS<span>.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Engineering Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Engineering Services / Revit MEP</div>
+    <h1>Revit MEP & BIM Modelling</h1>
+    <p>
+      Intelligent 3D modelling and coordinated building-services
+      documentation for mechanical, electrical and plumbing
+      engineering projects. We develop practical digital models
+      that support design development, coordination and project delivery.
+    </p>
+    <a class="btn" href="contact.html">Discuss Your Project</a>
+  </div>
+</div>
+
+<section>
+  <div class="section-heading">
+    <h2>Revit MEP Engineering Services</h2>
+    <p>
+      NOMS provides modelling and documentation support for building
+      services and mechanical systems, from individual system models
+      to coordinated MEP project deliverables.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="service-card">
+      <h3>HVAC Modelling</h3>
+      <p>3D modelling of heating, ventilation and air-conditioning systems.</p>
+      <ul>
+        <li>Air-conditioning ductwork</li>
+        <li>Supply and return air systems</li>
+        <li>Mechanical equipment placement</li>
+        <li>Duct fittings and accessories</li>
+        <li>HVAC layouts and sections</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Plumbing & Drainage</h3>
+      <p>Building water supply, sanitary and drainage system modelling.</p>
+      <ul>
+        <li>Cold and hot water systems</li>
+        <li>Sanitary drainage networks</li>
+        <li>Wastewater and vent piping</li>
+        <li>Pipe fittings and accessories</li>
+        <li>Plumbing layouts and details</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Fire Protection Modelling</h3>
+      <p>Revit modelling and documentation of fire protection systems.</p>
+      <ul>
+        <li>Fire sprinkler pipe networks</li>
+        <li>Sprinkler head positioning</li>
+        <li>Fire protection equipment</li>
+        <li>Pipe routing and fittings</li>
+        <li>System layouts and sections</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Mechanical Equipment & Plant Rooms</h3>
+      <p>Spatial arrangement and modelling of mechanical equipment.</p>
+      <ul>
+        <li>Mechanical equipment placement</li>
+        <li>Plant-room layouts</li>
+        <li>Equipment connections</li>
+        <li>Access and maintenance clearances</li>
+        <li>3D equipment coordination</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>MEP Coordination</h3>
+      <p>Model-based coordination support for building services.</p>
+      <ul>
+        <li>MEP model integration</li>
+        <li>Spatial coordination</li>
+        <li>Clash review support</li>
+        <li>Routing adjustments</li>
+        <li>Coordination views</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Industrial Piping in Revit</h3>
+      <p>3D modelling of industrial pipe networks and mechanical systems.</p>
+      <ul>
+        <li>Pipe routing and connections</li>
+        <li>Fittings, valves and accessories</li>
+        <li>Equipment connections</li>
+        <li>3D piping layouts</li>
+        <li>Model-based documentation</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="dark">
+  <div class="section-heading">
+    <h2>BIM Documentation & Deliverables</h2>
+    <p>
+      Models and documentation are prepared according to the
+      agreed project scope, information requirements and
+      software compatibility.
+    </p>
+  </div>
+
+  <div class="deliverables">
+    <div class="deliverable"><strong>RVT</strong><br>Native Revit project models</div>
+    <div class="deliverable"><strong>RFA</strong><br>Revit families where required</div>
+    <div class="deliverable"><strong>IFC</strong><br>Open BIM model exchange</div>
+    <div class="deliverable"><strong>DWG</strong><br>2D drawing exports</div>
+    <div class="deliverable"><strong>PDF</strong><br>Sheets and documentation</div>
+    <div class="deliverable"><strong>Schedules</strong><br>Equipment and system schedules</div>
+    <div class="deliverable"><strong>3D Views</strong><br>Model views and presentation exports</div>
+    <div class="deliverable"><strong>Other formats</strong><br>As agreed for the project</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>What We Can Develop</h2>
+    <p>
+      Revit project support can cover different stages of the
+      modelling and documentation process.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="service-card">
+      <h3>New MEP Models</h3>
+      <p>Develop building-services models from architectural backgrounds, engineering layouts and supplied design information.</p>
+    </div>
+    <div class="service-card">
+      <h3>Existing Model Development</h3>
+      <p>Continue, modify or improve existing Revit models based on updated project requirements.</p>
+    </div>
+    <div class="service-card">
+      <h3>Construction Documentation</h3>
+      <p>Prepare plans, sections, details, schedules and drawing sheets from the model.</p>
+    </div>
+    <div class="service-card">
+      <h3>Model Review & Updates</h3>
+      <p>Review model elements, correct agreed issues and update project documentation.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Selected Revit MEP Work</h2>
+    <p>
+      This section will showcase actual Revit models and project
+      documentation across HVAC, plumbing, fire protection and
+      industrial piping.
+    </p>
+  </div>
+
+  <div class="portfolio-note">
+    <h3>Revit MEP Portfolio</h3>
+    <p>
+      Approved project screenshots, 3D model views, coordinated
+      layouts and drawing examples will be presented here.
+      Project information will be anonymised where necessary.
+    </p>
+    <a class="btn" href="portfolio.html">Explore Portfolio</a>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Our Working Process</h2>
+    <p>A clear process keeps modelling and documentation aligned with project requirements.</p>
+  </div>
+
+  <div class="workflow">
+    <div class="step">
+      <h3>01. Project Inputs</h3>
+      <p>Review architectural backgrounds, engineering information, specifications and project requirements.</p>
+    </div>
+    <div class="step">
+      <h3>02. Model Development</h3>
+      <p>Build the required MEP systems and establish the relevant model elements and connections.</p>
+    </div>
+    <div class="step">
+      <h3>03. Coordination & Review</h3>
+      <p>Review layouts, routing, model information and agreed coordination requirements.</p>
+    </div>
+    <div class="step">
+      <h3>04. Documentation & Delivery</h3>
+      <p>Prepare the required drawings, schedules, model files and exports.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Need Revit MEP Modelling Support?</h2>
+  <p>
+    Whether you need a complete MEP model, a specific building-services
+    system or BIM documentation support, NOMS can assist with your project.
+  </p>
+  <a class="btn" href="contact.html">Contact NOMS</a>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>NOMS</strong> — Independent Engineering Design Practice</p>
+  <p><span>Beyond the Blueprint.</span></p>
+  <p>© 2026 NOMS. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
