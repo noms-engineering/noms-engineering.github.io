@@ -1,0 +1,816 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore NOMS engineering services including SolidWorks mechanical design, AutoCAD drafting, Revit MEP modelling and industrial piping.">
+  <title>Engineering Services | NOMS</title>
+
+  <style>
+    :root {
+      --navy: #142d3d;
+      --navy-light: #203e50;
+      --gold: #d6a75c;
+      --teal: #277c78;
+      --white: #ffffff;
+      --light: #f3f5f6;
+      --grey: #66747d;
+      --dark: #172a35;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      line-height: 1.7;
+      background: white;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: var(--navy);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      color: #e2e9ed;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold);
+    }
+
+    .nav-contact {
+      border: 1px solid var(--gold);
+      padding: 10px 19px;
+      border-radius: 3px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* PAGE HERO */
+
+    .page-hero {
+      background:
+        linear-gradient(90deg, rgba(20,45,61,0.97), rgba(20,45,61,0.85)),
+        repeating-linear-gradient(
+          135deg,
+          #203e50,
+          #203e50 2px,
+          #142d3d 2px,
+          #142d3d 8px
+        );
+
+      padding: 90px 0;
+      color: white;
+    }
+
+    .breadcrumb {
+      font-size: 13px;
+      color: #b9c8d0;
+      margin-bottom: 22px;
+    }
+
+    .breadcrumb a {
+      color: var(--gold);
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.2;
+      margin-bottom: 22px;
+    }
+
+    .page-hero p {
+      max-width: 750px;
+      color: #d6e0e5;
+      font-size: 17px;
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 75px 0 50px;
+      text-align: center;
+    }
+
+    .section-label {
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 39px);
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    .intro p {
+      color: var(--grey);
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* SERVICE CARDS */
+
+    .services {
+      padding: 35px 0 95px;
+      background: var(--light);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid #e2e8eb;
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(20,45,61,0.09);
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .service-image {
+      height: 230px;
+      background: var(--navy-light);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-image .image-placeholder {
+      font-size: 45px;
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .service-content {
+      padding: 30px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .service-number {
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    .service-content h2 {
+      color: var(--navy);
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .service-content p {
+      color: var(--grey);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .service-list {
+      list-style: none;
+      margin-bottom: 25px;
+    }
+
+    .service-list li {
+      font-size: 14px;
+      color: var(--dark);
+      padding: 5px 0;
+    }
+
+    .service-list li::before {
+      content: "✓";
+      color: var(--teal);
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .service-link {
+      margin-top: auto;
+      display: inline-block;
+      background: var(--navy);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .service-link:hover {
+      background: var(--teal);
+    }
+
+    /* DELIVERY APPROACH */
+
+    .delivery {
+      padding: 85px 0;
+      background: white;
+    }
+
+    .delivery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .delivery-card {
+      background: var(--light);
+      padding: 28px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .delivery-card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .delivery-card p {
+      color: var(--grey);
+      font-size: 14px;
+    }
+
+    /* CTA */
+
+    .cta {
+      background: var(--navy-light);
+      padding: 75px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .cta h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #d6e0e5;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 25px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e6bd7b;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #102432;
+      color: #c5d0d6;
+      padding: 45px 0 20px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 35px;
+    }
+
+    .footer-brand h2 {
+      color: white;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand h2 span {
+      color: var(--gold);
+    }
+
+    .footer-brand p,
+    .footer-links a {
+      font-size: 13px;
+    }
+
+    .footer-links h4 {
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      display: block;
+      color: #c5d0d6;
+      margin-bottom: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 20px;
+      text-align: center;
+      color: #91a1aa;
+      font-size: 12px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 850px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .delivery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 600px) {
+      .service-grid,
+      .delivery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .page-hero {
+        padding: 70px 0;
+      }
+
+      .service-image {
+        height: 200px;
+      }
+
+      .intro {
+        padding: 60px 0 40px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="container navbar">
+
+      <a href="index.html" class="logo">NOMS<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Engineering Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-contact">Contact</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE INTRODUCTION -->
+
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> / Engineering Services
+        </div>
+
+        <div class="eyebrow">What We Do</div>
+
+        <h1>Engineering Services</h1>
+
+        <p>
+          From mechanical design and technical drafting to industrial
+          piping and building services modelling, NOMS provides
+          engineering design support across a range of technical
+          applications.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+      <div class="container">
+
+        <div class="section-label">Our Capabilities</div>
+
+        <h2 class="section-title">
+          Design. Model. Document.
+        </h2>
+
+        <p>
+          Our services combine engineering understanding with
+          specialised design software to develop detailed models,
+          accurate technical drawings and structured engineering
+          documentation. Explore our four principal service areas.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- FOUR MAIN SERVICES -->
+
+    <section class="services">
+      <div class="container">
+
+        <div class="service-grid">
+
+          <!-- SOLIDWORKS -->
+
+          <article class="service-card">
+
+            <div class="service-image">
+              <div class="image-placeholder">3D CAD</div>
+            </div>
+
+            <div class="service-content">
+
+              <div class="service-number">01 / MECHANICAL DESIGN</div>
+
+              <h2>SolidWorks Design</h2>
+
+              <p>
+                Mechanical 3D modelling and product design support,
+                from individual components to complex assemblies
+                and detailed engineering drawings.
+              </p>
+
+              <ul class="service-list">
+                <li>3D Part Modelling</li>
+                <li>Mechanical Assembly Design</li>
+                <li>Exploded Views and Assembly Documentation</li>
+                <li>Engineering and Manufacturing Drawings</li>
+                <li>Design Visualisation</li>
+              </ul>
+
+              <a href="solidworks.html" class="service-link">
+                Explore SolidWorks Services →
+              </a>
+
+            </div>
+          </article>
+
+          <!-- AUTOCAD -->
+
+          <article class="service-card">
+
+            <div class="service-image">
+              <div class="image-placeholder">2D CAD</div>
+            </div>
+
+            <div class="service-content">
+
+              <div class="service-number">02 / TECHNICAL DRAFTING</div>
+
+              <h2>AutoCAD Drafting</h2>
+
+              <p>
+                Professional 2D technical drafting and engineering
+                documentation for mechanical, fabrication and
+                industrial piping applications.
+              </p>
+
+              <ul class="service-list">
+                <li>2D Mechanical Drawings</li>
+                <li>Fabrication and Detail Drawings</li>
+                <li>Piping Layout Drawings</li>
+                <li>P&ID and PFD Drawings</li>
+                <li>Drawing Revisions and Interpretation</li>
+              </ul>
+
+              <a href="autocad.html" class="service-link">
+                Explore AutoCAD Services →
+              </a>
+
+            </div>
+          </article>
+
+          <!-- REVIT MEP -->
+
+          <article class="service-card">
+
+            <div class="service-image">
+              <div class="image-placeholder">BIM / MEP</div>
+            </div>
+
+            <div class="service-content">
+
+              <div class="service-number">03 / BIM MODELLING</div>
+
+              <h2>Revit MEP</h2>
+
+              <p>
+                Building services and engineering system modelling
+                using BIM workflows for coordinated and detailed
+                technical project documentation.
+              </p>
+
+              <ul class="service-list">
+                <li>HVAC System Modelling</li>
+                <li>Plumbing System Modelling</li>
+                <li>Fire Protection Modelling</li>
+                <li>Industrial Piping Modelling</li>
+                <li>BIM Drawings and Documentation</li>
+              </ul>
+
+              <a href="revit-mep.html" class="service-link">
+                Explore Revit MEP Services →
+              </a>
+
+            </div>
+          </article>
+
+          <!-- INDUSTRIAL PIPING -->
+
+          <article class="service-card">
+
+            <div class="service-image">
+              <div class="image-placeholder">PIPING</div>
+            </div>
+
+            <div class="service-content">
+
+              <div class="service-number">04 / INDUSTRIAL SYSTEMS</div>
+
+              <h2>Industrial Piping</h2>
+
+              <p>
+                Technical design and documentation support for
+                industrial piping systems, depots and process
+                engineering applications.
+              </p>
+
+              <ul class="service-list">
+                <li>Industrial Piping Layouts</li>
+                <li>P&ID Development and Interpretation</li>
+                <li>Process Flow Diagrams</li>
+                <li>Piping Drawings and Revisions</li>
+                <li>3D Piping Modelling and Documentation</li>
+              </ul>
+
+              <a href="industrial-piping.html" class="service-link">
+                Explore Industrial Piping →
+              </a>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY APPROACH -->
+
+    <section class="delivery">
+      <div class="container">
+
+        <div class="section-label">Our Working Approach</div>
+
+        <h2 class="section-title">
+          From Project Requirements to Technical Deliverables
+        </h2>
+
+        <p style="color:var(--grey);max-width:760px;">
+          We focus on understanding the work required and producing
+          organised engineering outputs that support project
+          development, coordination and execution.
+        </p>
+
+        <div class="delivery-grid">
+
+          <div class="delivery-card">
+            <h3>Project Understanding</h3>
+            <p>
+              Reviewing available information, design requirements,
+              references and project specifications.
+            </p>
+          </div>
+
+          <div class="delivery-card">
+            <h3>Engineering Design</h3>
+            <p>
+              Developing appropriate models, drawings and
+              technical layouts using suitable design tools.
+            </p>
+          </div>
+
+          <div class="delivery-card">
+            <h3>Technical Documentation</h3>
+            <p>
+              Preparing clear engineering drawings, models
+              and supporting project documentation.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+
+    <section class="cta">
+      <div class="container">
+
+        <h2>Looking for Engineering Design Support?</h2>
+
+        <p>
+          Tell us about your project requirements and the
+          engineering support you need.
+        </p>
+
+        <a href="contact.html" class="btn">
+          Discuss Your Project
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-content">
+
+        <div class="footer-brand">
+          <h2>NOMS<span>.</span></h2>
+          <p>
+            Independent Engineering Design Practice.
+            <br><br>
+            Beyond the Blueprint.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="services.html">Engineering Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <a href="solidworks.html">SolidWorks Design</a>
+          <a href="autocad.html">AutoCAD Drafting</a>
+          <a href="revit-mep.html">Revit MEP</a>
+          <a href="industrial-piping.html">Industrial Piping</a>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        © 2026 NOMS. Beyond the Blueprint. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      navLinks.classList.toggle("active");
+
+      const isOpen = navLinks.classList.contains("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+  </script>
+
+</body>
+</html>
