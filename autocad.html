@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoCAD Drafting & Technical Drawings | NOMS</title>
+<meta name="description" content="NOMS provides AutoCAD mechanical drafting, fabrication drawings, piping layouts, P&IDs, PFDs and technical documentation.">
+<style>
+:root {
+  --navy:#142d3d;
+  --gold:#d6a75c;
+  --teal:#277c78;
+  --light:#f4f6f7;
+  --white:#fff;
+  --text:#263642;
+  --muted:#647480;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
+}
+a {text-decoration:none;color:inherit}
+header {
+  background:var(--navy);
+  color:white;
+  padding:20px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+}
+.logo {font-size:25px;font-weight:800;letter-spacing:2px}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:24px;flex-wrap:wrap}
+nav a {font-size:14px;color:#edf1f3}
+nav a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(120deg,#142d3d,#244b5b);
+  color:white;
+  padding:90px 7%;
+}
+.hero-content {max-width:850px}
+.eyebrow {
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:13px;
+  font-weight:bold;
+}
+h1 {font-size:clamp(36px,5vw,58px);line-height:1.15;margin:18px 0}
+.hero p {font-size:18px;color:#e0e8eb;max-width:720px}
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--navy);
+  padding:13px 24px;
+  margin-top:26px;
+  font-weight:bold;
+  border-radius:4px;
+}
+.btn:hover {background:white}
+section {padding:70px 7%}
+.section-heading {max-width:780px;margin-bottom:35px}
+h2 {font-size:32px;color:var(--navy);margin-bottom:14px}
+.section-heading p {color:var(--muted)}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.service-card {
+  padding:25px;
+  background:var(--light);
+  border-left:4px solid var(--teal);
+  border-radius:5px;
+}
+.service-card h3 {color:var(--navy);margin-bottom:10px;font-size:19px}
+.service-card p {font-size:14px;color:var(--muted)}
+.service-card ul {padding-left:18px;margin-top:12px;font-size:14px}
+.dark {background:var(--navy);color:white}
+.dark h2 {color:white}
+.dark .section-heading p {color:#d0dce1}
+.deliverables {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:12px;
+}
+.deliverable {
+  background:#203e50;
+  padding:17px;
+  border-radius:4px;
+  color:white;
+  font-size:14px;
+}
+.workflow {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:20px;
+}
+.step {border-top:3px solid var(--gold);padding-top:18px}
+.step h3 {color:var(--navy);margin-bottom:8px}
+.step p {color:var(--muted);font-size:14px}
+.portfolio-note {
+  padding:28px;
+  background:var(--light);
+  border-radius:5px;
+}
+.portfolio-note p {color:var(--muted);margin-top:8px}
+.cta {
+  background:#edf2f3;
+  text-align:center;
+}
+.cta p {max-width:650px;margin:0 auto;color:var(--muted)}
+footer {
+  background:#0d202c;
+  color:#d0dce1;
+  padding:28px 7%;
+  text-align:center;
+  font-size:13px;
+}
+footer span {color:var(--gold)}
+@media(max-width:600px) {
+  header {padding:18px 5%}
+  nav {gap:13px}
+  nav a {font-size:13px}
+  section {padding:52px 6%}
+  .hero {padding:65px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">NOMS<span>.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Engineering Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Engineering Services / AutoCAD</div>
+    <h1>AutoCAD Drafting & Technical Documentation</h1>
+    <p>
+      Accurate 2D engineering drawings, mechanical detailing,
+      piping documentation and fabrication-ready CAD deliverables.
+      We turn engineering concepts, sketches and existing designs
+      into clear technical drawings.
+    </p>
+    <a class="btn" href="contact.html">Discuss Your Project</a>
+  </div>
+</div>
+
+<section>
+  <div class="section-heading">
+    <h2>AutoCAD Engineering Services</h2>
+    <p>
+      From individual components to complete drawing packages,
+      NOMS provides drafting and documentation support for
+      engineering, manufacturing and industrial applications.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="service-card">
+      <h3>Mechanical Drafting</h3>
+      <p>Detailed 2D drawings for mechanical components and systems.</p>
+      <ul>
+        <li>Component and part drawings</li>
+        <li>Assembly drawings</li>
+        <li>General arrangement drawings</li>
+        <li>Sections and detailed views</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Fabrication Drawings</h3>
+      <p>Technical documentation supporting workshop and manufacturing activities.</p>
+      <ul>
+        <li>Fabrication details</li>
+        <li>Dimensions and annotations</li>
+        <li>Structural and mechanical details</li>
+        <li>Cutting profiles and layouts</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>P&ID and PFD Drawings</h3>
+      <p>Process documentation for industrial piping and process systems.</p>
+      <ul>
+        <li>P&ID drafting and modification</li>
+        <li>PFD preparation and revision</li>
+        <li>Equipment and instrument symbols</li>
+        <li>Line identification and documentation</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Piping Drawings</h3>
+      <p>Clear technical drawings for industrial piping arrangements.</p>
+      <ul>
+        <li>Piping layouts</li>
+        <li>Pipe routing drawings</li>
+        <li>Isometric drawings</li>
+        <li>Pipe and fitting details</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Drawing Conversion & Revision</h3>
+      <p>Updating existing drawings and converting technical information into CAD.</p>
+      <ul>
+        <li>PDF to CAD redrawing</li>
+        <li>Sketches to technical drawings</li>
+        <li>Existing drawing modifications</li>
+        <li>DWG and DXF conversion</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>CAD for Manufacturing</h3>
+      <p>Digital drawing preparation for compatible production workflows.</p>
+      <ul>
+        <li>Laser cutting DXF profiles</li>
+        <li>Plasma cutting profiles</li>
+        <li>CNC drawing preparation</li>
+        <li>2D cutting layouts</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="dark">
+  <div class="section-heading">
+    <h2>Drawing Deliverables</h2>
+    <p>
+      Files are prepared according to the client's software,
+      project requirements and intended application.
+    </p>
+  </div>
+
+  <div class="deliverables">
+    <div class="deliverable"><strong>DWG</strong><br>Editable AutoCAD drawings</div>
+    <div class="deliverable"><strong>DXF</strong><br>CAD exchange and cutting profiles</div>
+    <div class="deliverable"><strong>PDF</strong><br>Drawing sheets and documentation</div>
+    <div class="deliverable"><strong>STEP / STP</strong><br>3D CAD exchange when required</div>
+    <div class="deliverable"><strong>IGES / IGS</strong><br>Compatible 3D geometry exchange</div>
+    <div class="deliverable"><strong>Other formats</strong><br>As agreed for the project</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Selected Drafting Work</h2>
+    <p>
+      Examples of relevant engineering work can be presented
+      here to demonstrate drawing quality and technical capability.
+    </p>
+  </div>
+
+  <div class="portfolio-note">
+    <h3>Engineering Drawing Portfolio</h3>
+    <p>
+      Project drawings, piping documentation, fabrication details
+      and selected CAD examples will be added here using approved,
+      anonymised project material.
+    </p>
+    <a class="btn" href="portfolio.html">Explore Portfolio</a>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>How We Work</h2>
+    <p>A structured process helps keep drawing requirements clear.</p>
+  </div>
+
+  <div class="workflow">
+    <div class="step">
+      <h3>01. Project Review</h3>
+      <p>Review sketches, references, existing drawings and technical requirements.</p>
+    </div>
+    <div class="step">
+      <h3>02. Drafting</h3>
+      <p>Develop drawings using the agreed dimensions, standards and design inputs.</p>
+    </div>
+    <div class="step">
+      <h3>03. Review & Revision</h3>
+      <p>Submit drawings for review and incorporate agreed corrections.</p>
+    </div>
+    <div class="step">
+      <h3>04. Delivery</h3>
+      <p>Provide the agreed editable CAD files and documentation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Have a Drawing or Drafting Project?</h2>
+  <p>
+    Whether you need a new technical drawing, a revision to an
+    existing design or a complete drafting package, NOMS can
+    support your engineering documentation requirements.
+  </p>
+  <a class="btn" href="contact.html">Contact NOMS</a>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>NOMS</strong> — Independent Engineering Design Practice</p>
+  <p><span>Beyond the Blueprint.</span></p>
+  <p>© 2026 NOMS. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
